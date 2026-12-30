@@ -1,0 +1,26 @@
+{
+  "name": "dao-shui-pai-xu-you-xi",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit",
+    "start": "node server.mjs"
+  },
+  "dependencies": {
+    "@tanstack/react-query": "^5.90.0",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.13",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^4.6.0",
+    "tailwindcss": "^4.1.13",
+    "tailwindcss-safe-area": "^1.3.0",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  }
+}
